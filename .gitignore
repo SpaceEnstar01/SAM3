@@ -151,3 +151,8 @@ Thumbs.db
 # BPE vocabulary files
 *.bpe
 *.vocab
+
+# Large model files and cache
+zexuan/model/
+*.incomplete
+.cache/
