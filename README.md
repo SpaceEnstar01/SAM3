@@ -157,3 +157,5 @@ For more information about SAM3, please visit:
 - **Demo**: https://segment-anything.com/
 
 Special thanks to the Meta AI Research team for developing and open-sourcing SAM3.
+###2025-12
+###和技术的深度交互是个神奇的感觉 
